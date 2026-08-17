@@ -1,0 +1,12 @@
+project.private.config.json
+node_modules/
+miniprogram_npm/
+coverage/
+dist/
+tmp/
+audio/generated/
+.DS_Store
+*.log
+.env
+.env.*
+!.env.example

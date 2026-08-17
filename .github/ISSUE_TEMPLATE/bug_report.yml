@@ -1,0 +1,54 @@
+name: 缺陷报告
+description: 报告可复现的规则、界面、音频或 AI 协议问题
+title: "[Bug] "
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: 感谢你帮助我们定位问题。随机行为请尽量附上对局 Seed。
+  - type: textarea
+    id: summary
+    attributes:
+      label: 问题描述
+      description: 实际发生了什么？你原本期待什么？
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: 复现步骤
+      placeholder: |
+        1. 使用 Seed ...
+        2. 进入第 ... 轮
+        3. 对 ... 执行 ...
+    validations:
+      required: true
+  - type: input
+    id: seed
+    attributes:
+      label: 对局 Seed
+      description: 如果问题发生在随机对局中，请提供 Seed；不适用可留空。
+  - type: dropdown
+    id: environment
+    attributes:
+      label: 运行环境
+      options:
+        - 微信开发者工具
+        - 微信真机
+        - Node.js 测试
+        - 浏览器视觉测试壳
+        - 其他
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: 补充证据
+      description: 可附截图、日志或最小测试。请先删除 AppID、密钥和个人信息。
+  - type: checkboxes
+    id: safety
+    attributes:
+      label: 提交前确认
+      options:
+        - label: 我已确认内容中不包含 API Key、真实 AppID 或其他敏感信息。
+          required: true

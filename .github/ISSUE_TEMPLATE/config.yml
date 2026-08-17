@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 私密报告安全问题
+    url: https://github.com/chenzhiyong1994/unverified-survivors/security/advisories/new
+    about: 请不要在公开 Issue 中披露尚未修复的漏洞或凭据。
